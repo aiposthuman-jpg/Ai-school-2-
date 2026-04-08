@@ -1,0 +1,14 @@
+# Environment
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Temporary files
+temp_clone/
+*.log
+
+# IDE
+.vscode/
+.idea/
